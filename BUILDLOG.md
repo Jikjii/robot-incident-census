@@ -114,3 +114,17 @@
   1. Should the weekly Action commit candidates straight to `census/next`, the branch this agent also pushes to? A plain push can fail if both land at once (it never force-pushes). A separate `census/candidates` branch would avoid that.
   2. Robots that are struck and don't cause the impact (Phoenix 2026-11-16, Dallas August 2026): in or out?
   3. Earlier questions in this log (remote-operator crashes, the Ottogi SF arm fatality, OSHA access, the shuttle type) are still open.
+
+## 2026-11-25 (America/New_York): weekly run
+- Window: incidents reported 2026-11-11 to 2026-11-25. About 25 web calls. `census/next` was already up to date with `main`, so the rebase was a no-op.
+- Incidents added: 2. Total: 34.
+  - RIC-2026-022: Waymo recall 26E086 (4,488 driverless vehicles, filed 2026-11-19): eight Waymos entered freeway lanes closed by cones, CHP traffic breaks or construction vehicles between 2026-10-01 and 2026-11-06, and three more on 2026-11-09 after Waymo had narrowed its freeway scope. No collisions or injuries. Dated to the month (2026-10) because the Part 573 chronology gives a range, not the first day. Tier A (Part 573 report), plus Reuters via US News. This is separate from RIC-2026-020 (the California DMV order).
+  - RIC-2026-023: Waymo recall 26E087 (4,488 vehicles, received 2026-11-20): vehicles may fail to stay stopped for police hand signals. Dated 2026-05-08, the collision Reuters says prompted it (a Waymo followed an officer's directions while the officer was briefly obstructed). NHTSA hadn't posted the Part 573 report, so the chronology, city and harm of that collision are unconfirmed; `harm` is `unknown`. Tier A (NHTSA recalls API record), plus Reuters via US News.
+- TODO: OSHA is still blocked (www.osha.gov returned 403 again; enforcedata.dol.gov now redirects to data.dol.gov, which needs the key), so I noted that and took the next item. Done: the site (`python -m census site` writes `docs/index.html`). A test now fails if the page is stale, so every data change has to be followed by `python -m census site`.
+- Not added:
+  - Phoenix, 2026-11-20: an unoccupied Waymo crept through police tape into a crash scene at 19th and Glendale avenues; an officer stopped it and Waymo support backed it out (FOX 10, Waymo statement). No harm and no regulator record.
+  - Atlanta robotic hysterectomy suit (InvestigateTV, 2026-11-10): a malpractice suit against the hospital and surgeon, not an allegation about the robot.
+- Needs Geraldo's decision:
+  1. Switch on GitHub Pages for `docs/` on `main` once this PR is merged.
+  2. RIC-2026-023's date rests on Reuters until NHTSA posts the 26E087 Part 573 report. Next week's run should check that report and correct the date or harm if its chronology differs.
+  3. Earlier questions in this log (remote-operator crashes, robots struck without causing the impact, the Ottogi SF arm fatality, OSHA access, the shuttle type, where the Action commits candidates) are still open.
