@@ -128,3 +128,22 @@
   1. Switch on GitHub Pages for `docs/` on `main` once this PR is merged.
   2. RIC-2026-023's date rests on Reuters until NHTSA posts the 26E087 Part 573 report. Next week's run should check that report and correct the date or harm if its chronology differs.
   3. Earlier questions in this log (remote-operator crashes, robots struck without causing the impact, the Ottogi SF arm fatality, OSHA access, the shuttle type, where the Action commits candidates) are still open.
+
+## 2026-12-02 (America/New_York): weekly run
+- Window: incidents reported 2026-11-18 to 2026-12-02. About 45 web calls. `census/next` was already up to date with `main`, so the rebase was a no-op. The `add_repo` tool wasn't available in this session, but the existing clone could fetch and push.
+- Incidents added: 0. Total: 34. Nothing found in the window could be verified as an in-scope incident; no new ADS equipment recalls after 26E087 were posted (26E088 to 26E099 return nothing from the NHTSA recalls API).
+- Correction: RIC-2026-023. NHTSA has now posted the 26E087 Part 573 report (RCLRPT-26E087-0776). It confirms the 2026-05-08 date, but its chronology differs from the Reuters account: an officer signaled the Waymo to stop, cross-traffic hid the officer, and the Waymo then proceeded and collided with a vehicle that emerged from behind an occlusion. Summary and sources updated (Part 573 first). City and harm are still not stated, so `location` and `harm` stay as they were. This closes last week's question 2.
+- TODO: OSHA is still blocked (www.osha.gov returned 403 again; data.dol.gov serves an HTML page without the API key), so I added a note and took the next item. Done: the weekly X thread draft (`python -m census posts` writes `posts/YYYY-MM-DD.md`); this week's draft is in `posts/2026-12-02.md`.
+- Not added:
+  - Miami, reported 2026-11-22: a human-driven car drifting through an intersection struck a Waymo carrying three passengers during a street takeover; police reported no injuries (PCN, crediting Cybernews). The Waymo was struck, not the cause, and the source is an aggregator.
+  - Philadelphia delivery robot hit by a driver (6abc, 2026-05-13): outside the window, robot struck, minor damage to the robot only.
+  - CMR Surgical Versius recall Z-2717-2026 (initiated 2026-06-09): a cybersecurity configuration fix (Secure Boot not enabled) with no reported harm, posted in July.
+  - Waymo Ojai (Zeekr) crash into parked cars in Los Angeles (January 2026): a human was driving, so out of scope.
+- Possible backfill gaps found (outside this week's window, not verified, so not added):
+  - Dallas, about August 2026: an SUV struck a pedestrian, who was then hit by an unoccupied Waymo; the pedestrian died. Only an AI-assisted opinion piece (bytevyte.com, 2026-08-11) could be read; the Austin American-Statesman story blocks automated fetching. Needs a police, NHTSA SGO or Waymo source.
+  - Zhuzhou, Hunan, early December 2025: a vehicle marked "Hello Autonomous Driving" was reportedly involved in a crosswalk crash with two people taken to hospital (Jiemian, about 2025-12-11). Other outlets attributed a Zhuzhou crash that week to Baidu's Apollo Go, so the company needs confirming.
+- Needs Geraldo's decision:
+  1. Switch on GitHub Pages for `docs/` on `main` once this PR is merged (still open).
+  2. Should the weekly Action also run `python -m census posts`, so each week's draft is committed automatically?
+  3. Should the two backfill gaps above be chased by a dedicated backfill run, given the weekly job only looks back 14 days?
+  4. Earlier questions in this log (remote-operator crashes, robots struck without causing the impact, the Ottogi SF arm fatality, OSHA access, the shuttle type, where the Action commits candidates) are still open.
