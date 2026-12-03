@@ -1,6 +1,6 @@
 import sys
 
-USAGE = "usage: python -m census validate [path/to/incidents.csv] | python -m census openfda [options] | python -m census nhtsa [options] | python -m census safetygate [options] | python -m census newcandidates PREVIOUS_DIR CURRENT_DIR --out PATH | python -m census site [--data PATH] [--out DIR]"
+USAGE = "usage: python -m census validate [path/to/incidents.csv] | python -m census openfda [options] | python -m census nhtsa [options] | python -m census safetygate [options] | python -m census newcandidates PREVIOUS_DIR CURRENT_DIR --out PATH | python -m census site [--data PATH] [--out DIR] | python -m census posts [--data PATH] [--date YYYY-MM-DD] [--days N] [--out-dir DIR]"
 
 if __name__ == "__main__":
     args = sys.argv[1:]
@@ -16,6 +16,8 @@ if __name__ == "__main__":
         from census.newcandidates import main
     elif args and args[0] == "site":
         from census.site import main
+    elif args and args[0] == "posts":
+        from census.posts import main
     else:
         print(USAGE, file=sys.stderr)
         sys.exit(2)
