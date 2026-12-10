@@ -147,3 +147,22 @@
   2. Should the weekly Action also run `python -m census posts`, so each week's draft is committed automatically?
   3. Should the two backfill gaps above be chased by a dedicated backfill run, given the weekly job only looks back 14 days?
   4. Earlier questions in this log (remote-operator crashes, robots struck without causing the impact, the Ottogi SF arm fatality, OSHA access, the shuttle type, where the Action commits candidates) are still open.
+
+## 2026-12-09 (America/New_York): weekly run
+- Window: incidents reported 2026-11-25 to 2026-12-09. About 20 web searches and page reads, plus the NHTSA recalls and openFDA recall APIs. `census/next` was already up to date with `main`, so the rebase was a no-op. The `add_repo` tool wasn't available in this session; the existing clone could fetch and push.
+- Incidents added: 0. Total: 34. Nothing in the window could be verified as an in-scope incident. No new ADS equipment recalls after 26E087 (26E088 to 26E090 are conventional equipment; 26E091 to 26E105 return nothing), and openFDA lists no product-code NAY recalls posted since 2026-09-01.
+- TODO: OSHA is still blocked (www.osha.gov 403; data.dol.gov serves HTML; the DOL v4 API answers 401 without a key). Note added. Every other TODO item is done, so no item was implemented this week.
+- Not added:
+  - Davis, CA (Yolo Causeway, I-80), 2026-12-07 about 12:14 a.m.: a hit-and-run driver changed lanes into a Waymo; the Waymo's driver had minor injuries (KCRA, citing CHP). It was drivered testing, not driverless, and the Waymo was struck, not the cause.
+  - Zagreb, 2026-12-08 (Tuesday, about 6:50 p.m.): a driverless Verne robotaxi with no one aboard was rear-ended at a red light and pushed into a four-car chain collision; one person hospitalized (Croatia Week, citing Verne and 24sata). Verne says it will give police footage and vehicle data. Struck, not the cause, per Verne; investigation open. A "two crashes in under 24 hours" story (IntelliNews) couldn't be opened, so the second crash is unverified.
+  - Miami, 2026-11-22: a police cruiser, hit by another vehicle, crashed into a stopped Waymo; a passenger was hospitalized in stable condition (WSVN via a law-firm blog). Struck, not the cause.
+  - 24/7 Wall St. "four-legged delivery robot" settlement (2026-12-08): a hypothetical, not a real incident.
+- Possible backfill gaps found (outside the window, not verified, so not added):
+  - San Francisco, 2026-01-17: a Zoox robotaxi struck a car door opened into its path, injuring the person who opened it; SFPD investigating, Zoox filed a DMV crash report (TechCrunch 2026-01-28, MissionLocal).
+  - Macau, March 2026: a humanoid robot reportedly startled an elderly woman, who was hospitalized; police led the robot away (SCMP, The Standard). Whether it was teleoperated needs checking.
+  - Dundee, Michigan, spring 2025: a Stellantis mechanic was pinned between a robot arm and a conveyor at a parts washer and died; MIOSHA opened an inspection 2025-04-07; a lawsuit alleges the interlock was bypassed with a key (The Auto Wire via Yahoo, 2026-08-18).
+- Needs Geraldo's decision:
+  1. Robots that are struck and don't cause the impact keep coming up (Davis, Zagreb and Miami this week): in or out?
+  2. The OSHA pull needs a DOL API key (for example as a GitHub Actions secret) or network access to osha.gov. It's the last open TODO item, so next week's run has no TODO work unless that changes or new items are added.
+  3. Should a dedicated backfill run chase the gaps above and last week's (Dallas August 2026, Zhuzhou December 2025)?
+  4. Earlier questions in this log (GitHub Pages, posts in the weekly Action, remote-operator crashes, the Ottogi SF arm fatality, the shuttle type, where the Action commits candidates) are still open.
