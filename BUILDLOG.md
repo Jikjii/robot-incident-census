@@ -166,3 +166,26 @@
   2. The OSHA pull needs a DOL API key (for example as a GitHub Actions secret) or network access to osha.gov. It's the last open TODO item, so next week's run has no TODO work unless that changes or new items are added.
   3. Should a dedicated backfill run chase the gaps above and last week's (Dallas August 2026, Zhuzhou December 2025)?
   4. Earlier questions in this log (GitHub Pages, posts in the weekly Action, remote-operator crashes, the Ottogi SF arm fatality, the shuttle type, where the Action commits candidates) are still open.
+
+## 2026-12-16 (America/New_York): weekly run
+- Window: incidents reported 2026-12-02 to 2026-12-16. About 45 web searches and page reads, plus the NHTSA and openFDA APIs. `census/next` was already up to date with `main`, so the rebase was a no-op. The `add_repo` tool wasn't available in this session; the existing clone could fetch and push.
+- Incidents added: 2. Total: 36. Both come from the NHTSA Standing General Order file updated 2026-12-15, which redacts exact dates, so they are dated to the month.
+  - RIC-2026-024: Aurora, Midland, Texas, October 2026 (SGO 30530-17748): an Aurora truck in autonomy moved into the left lane and hit the trailer of a passing tractor-trailer. Property damage. The report calls it a "driverless mission" with no passenger in the vehicle, but its operator-type field says "In-Vehicle and Remote (Commercial / Test)", so the summary attributes "driverless" to Aurora.
+  - RIC-2026-025: Waymo, San Francisco, November 2026 (SGO 30270-17589): a driverless Waymo made contact with a pedestrian entering a crosswalk; taken to hospital with alleged minor injuries.
+  - Evidence is `unknown` for both: the reports mark telematics and video as available, but don't say what they show or that anyone official relied on them.
+- TODO: OSHA is still blocked (www.osha.gov 403; the DOL v4 API 401 without a key). Note added. Every other item is done, so nothing was implemented.
+- Official records checked: no new ADS recalls after 26E087 (26E088 to 26E091 and 26E094 are other equipment; the rest of 26E092 to 26E115 return nothing). openFDA lists no new robotic-surgery recalls posted since 2026-10-16 for the product codes checked (NAY, OLO and two others). Safety Gate: no robot alerts.
+- Not added:
+  - Round Rock, Texas, 2026-12-15: a Tesla Cybercab hit a guardrail end cap, and Tesla's app then showed Robotaxi service blocked in Round Rock and Pflugerville (Electrek, 2026-12-16). Every story traces back to Electrek's account and photos; there is no Tesla, police or city statement, and whether the car was driving itself is unconfirmed. Recheck next week: a strong candidate.
+  - New Orleans, November 2026 (SGO 30270-17558): a Waymo hit an impact attenuator and the test driver was hospitalized with alleged moderate injuries. The test driver had taken over just before impact, the same open question as Grab/WeRide in January.
+  - Other SGO reports new in this release (155 in all): mostly robotaxis struck by others, or low-speed contact with curbs, barrier arms, chains and animals, without injuries.
+  - Struck, not the cause: Miami Cybercab (2026-12-13, pickup driver cited), Las Vegas Waymo (2026-12-09, fatal crash between two other vehicles, per roboincidents.com only), and both Verne crashes: Velika Gorica on 2026-12-08 (one person hospitalized) and Zagreb on 2026-12-09 (no injuries). This settles last week's unverified second Verne crash; last week's entry placed the first one in Zagreb, but local outlets say Velika Gorica.
+  - Singapore LTA's first AV Pulse Report (early December, seven incidents, no injuries): the two 2026-11-05 cases are already RIC-2026-018 and 019. The others are two rear-endings where the AV wasn't at fault, two traffic violations without a collision (Grab 2026-08-13, ComfortDelGro 2026-10-31) and a lane-change case under review (2026-11-06). I read news coverage only, not the LTA report itself.
+  - Miami-Dade, 2026-12-07: dozens of Waymos blocked a residential street. No harm.
+  - Workplace deaths in Steelton, Pennsylvania (2026-12-15) and McBee, South Carolina (2026-12-14): the sources don't mention a robot.
+- Needs Geraldo's decision:
+  1. The weekly Action can't run on its schedule: `weekly.yml` is only on `census/next`, and GitHub runs schedules from the default branch. Merging PR #1 fixes it.
+  2. Autonomous trucks (RIC-2026-024) are coded `robotaxi`, the closest match in the methodology. Should trucks and shuttles get their own type?
+  3. Crashes just after a human takeover (New Orleans, Grab/WeRide): in or out? And robots that are struck: in or out?
+  4. Are regulator-recorded traffic violations with no collision (Singapore) near misses for the census?
+  5. Earlier questions in this log (DOL API key, GitHub Pages, posts in the weekly Action, remote-operator crashes, the Ottogi SF arm fatality, the backfill run, where the Action commits candidates) are still open.
