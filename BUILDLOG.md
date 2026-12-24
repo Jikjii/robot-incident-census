@@ -189,3 +189,22 @@
   3. Crashes just after a human takeover (New Orleans, Grab/WeRide): in or out? And robots that are struck: in or out?
   4. Are regulator-recorded traffic violations with no collision (Singapore) near misses for the census?
   5. Earlier questions in this log (DOL API key, GitHub Pages, posts in the weekly Action, remote-operator crashes, the Ottogi SF arm fatality, the backfill run, where the Action commits candidates) are still open.
+
+## 2026-12-23 (America/New_York): weekly run
+- Window: incidents reported 2026-12-09 to 2026-12-23. About 25 web searches and page reads, plus the NHTSA SGO file, the NHTSA recalls API and the openFDA recall API. `census/next` was already up to date with `main`, so the rebase was a no-op. The `add_repo` tool wasn't available in this session; the existing clone could fetch and push.
+- Incidents added: 2. Total: 38.
+  - RIC-2026-026: Tesla, Dallas, September 2026 (SGO 13781-17015): a driverless Tesla robotaxi with riders aboard drove over a pothole near a work zone at about 29 mph; one rider alleged they sought medical care ("Minor W/ Hospitalization"). It was submitted in October and first published in the 2026-12-15 SGO release, and Electrek reported it on 2026-12-17. Electrek says Tesla's safety page reports its own investigation "found no injury"; I didn't open that page, so the summary doesn't cite it. Evidence `unknown`.
+  - RIC-2026-027: Tesla, Round Rock, Texas, 2026-12-15: an unoccupied Cybercab hit a crash attenuator on RM 620. Last week's "recheck next week" candidate. It now has a police account: Round Rock police said the Cybercab "took evasive action to avoid a potential collision" and that they requested video footage from Tesla. NHTSA said it is in contact with Tesla but has not opened an investigation. No injuries. Evidence `under_investigation`, because police are reviewing the vehicle's video. The Statesman original blocks automated fetching, so its Yahoo syndication is cited. No source says whether the car was driving itself or was remotely operated; the summary says only "unoccupied".
+- Official records checked: no new ADS equipment recalls (26E092 to 26E094 are other equipment; 26E095 to 26E125 return nothing). openFDA lists no NAY or OLO recalls posted since 2026-11-01. The latest SGO release has no new hospitalization, serious or fatal ADS reports beyond those noted here.
+- TODO: OSHA is still blocked (www.osha.gov 403; the DOL v4 API 401 without a key). Note added. Every other item is done, so nothing was implemented.
+- Not added:
+  - Austin, 2026-12-20: a Zoox test robotaxi drove into an active police scene and touched the crime-scene tape. No contact with people and no harm reported. Zoox said it is "aware and investigating" (The Inference, citing KXAN).
+  - New Orleans, September 2026 (SGO 30270-16952): the Waymo test driver had switched to manual mode before the car hit a fire hydrant, and the driver was hospitalized. This is the same takeover question as before.
+  - Atlanta, October 2026 (SGO 30270-16980): a trailer struck a stopped Waymo and a passenger was hospitalized. Struck, not the cause.
+  - Norway, reported 2026-12-23: a "Propy" home humanoid knocked over objects and kicked a chair during a test at a co-founder's home. The only source is an AI-translated SBS story based on an Instagram video. No harm beyond objects.
+  - "Robot crash leaves nine injured" (homelearningassociation.com): the page redirects to an unrelated host and couldn't be read.
+  - Possible backfill gap (outside the window): Tesla, Austin, July 2025 (SGO 13781-11375): a driverless Tesla creeping forward at a yield was rear-ended, and the safety monitor later sought medical evaluation. Struck, not the cause.
+- Needs Geraldo's decision:
+  1. Merge PR #1 so the weekly Action runs on its schedule and GitHub Pages can be switched on for `docs/`.
+  2. RIC-2026-027 is coded `robotaxi`, but no source says whether the Cybercab was driving itself or was remotely operated. Keep it, or hold it until NHTSA's SGO report is published?
+  3. Earlier questions in this log are still open: the DOL API key, crashes after a human takeover, robots that are struck, Singapore violations, a type for trucks and shuttles, remote-operator crashes, posts in the weekly Action, the backfill run, and the Ottogi SF arm fatality.
