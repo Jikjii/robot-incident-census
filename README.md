@@ -53,6 +53,7 @@ Python 3.11 or newer.
 ```bash
 pip install -r requirements.txt
 python -m census validate      # checks data/incidents.csv against the schema
+python -m census site          # rebuilds the site in docs/ from the data
 python -m pytest -q
 ```
 
