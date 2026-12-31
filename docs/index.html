@@ -33,7 +33,7 @@ footer{color:var(--muted);font-size:.85rem;margin-top:32px}
 <body>
 <main>
 <h1>Robot Incident Census</h1>
-<p class="lede">38 incidents since January 2025, each with sources anyone can open. The census is a floor,
+<p class="lede">39 incidents since January 2025, each with sources anyone can open. The census is a floor,
 not a complete count, and not a finding of fault: every row reports what its sources say.
 The evidence column records what the sources say about the robot's own data, logs or video.</p>
 <div class="grid">
@@ -42,14 +42,14 @@ The evidence column records what the sources say about the robot's own data, log
 <div class="row"><span>surgical</span><span class="track"><span class="fill" style="display:block;width:23%"></span></span><span class="n">6</span></div>
 <div class="row"><span>delivery</span><span class="track"><span class="fill" style="display:block;width:15%"></span></span><span class="n">4</span></div>
 <div class="row"><span>warehouse</span><span class="track"><span class="fill" style="display:block;width:0%"></span></span><span class="n">0</span></div>
-<div class="row"><span>industrial</span><span class="track"><span class="fill" style="display:block;width:4%"></span></span><span class="n">1</span></div>
+<div class="row"><span>industrial</span><span class="track"><span class="fill" style="display:block;width:8%"></span></span><span class="n">2</span></div>
 <div class="row"><span>cobot</span><span class="track"><span class="fill" style="display:block;width:0%"></span></span><span class="n">0</span></div>
 <div class="row"><span>humanoid</span><span class="track"><span class="fill" style="display:block;width:4%"></span></span><span class="n">1</span></div>
 <div class="row"><span>service</span><span class="track"><span class="fill" style="display:block;width:0%"></span></span><span class="n">0</span></div>
 <div class="row"><span>other</span><span class="track"><span class="fill" style="display:block;width:0%"></span></span><span class="n">0</span></div>
 </div>
 <div class="card"><h3>By harm</h3>
-<div class="row"><span>fatality</span><span class="track"><span class="fill" style="display:block;width:7%"></span></span><span class="n">1</span></div>
+<div class="row"><span>fatality</span><span class="track"><span class="fill" style="display:block;width:14%"></span></span><span class="n">2</span></div>
 <div class="row"><span>injury</span><span class="track"><span class="fill" style="display:block;width:64%"></span></span><span class="n">9</span></div>
 <div class="row"><span>property</span><span class="track"><span class="fill" style="display:block;width:50%"></span></span><span class="n">7</span></div>
 <div class="row"><span>near_miss</span><span class="track"><span class="fill" style="display:block;width:29%"></span></span><span class="n">4</span></div>
@@ -61,8 +61,8 @@ The evidence column records what the sources say about the robot's own data, log
 <div class="row"><span>logs_cited</span><span class="track"><span class="fill" style="display:block;width:3%"></span></span><span class="n">1</span></div>
 <div class="row"><span>logs_disputed</span><span class="track"><span class="fill" style="display:block;width:0%"></span></span><span class="n">0</span></div>
 <div class="row"><span>logs_unavailable</span><span class="track"><span class="fill" style="display:block;width:0%"></span></span><span class="n">0</span></div>
-<div class="row"><span>under_investigation</span><span class="track"><span class="fill" style="display:block;width:28%"></span></span><span class="n">8</span></div>
-<div class="row"><span>unknown</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="n">29</span></div>
+<div class="row"><span>under_investigation</span><span class="track"><span class="fill" style="display:block;width:27%"></span></span><span class="n">8</span></div>
+<div class="row"><span>unknown</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="n">30</span></div>
 </div>
 </div>
 <h2>Every incident</h2>
@@ -70,6 +70,7 @@ The evidence column records what the sources say about the robot's own data, log
 <table>
 <thead><tr><th>ID</th><th>Date</th><th>Robot</th><th>Company</th><th>Location</th><th>Summary</th><th>Harm</th><th>Evidence</th><th>Best source</th><th>Sources</th></tr></thead>
 <tbody>
+<tr><td class="id">RIC-2026-028</td><td>2026-12-22</td><td>industrial</td><td>Pitti Engineering</td><td>Chhatrapati Sambhajinagar, Maharashtra, India</td><td class="sum">A contract worker cleaning a restricted robotic area at Pitti Engineering&#x27;s plant was hit by a robot and later declared dead at hospital, Lokmat Times reported; the company informed Maharashtra&#x27;s industrial safety department, whose officials visited.</td><td>fatality</td><td>unknown</td><td>C · news</td><td class="src"><a href="https://www.lokmattimes.com/aurangabad/worker-dies-after-being-hit-by-robot-in-company-a001/" rel="noopener">www.lokmattimes.com</a><a href="https://www.freepressjournal.in/pune/video-worker-dies-after-being-hit-by-robot-at-pitti-engineering-factory-in-chhatrapati-sambhajinagar" rel="noopener">www.freepressjournal.in</a></td></tr>
 <tr><td class="id">RIC-2026-027</td><td>2026-12-15</td><td>robotaxi</td><td>Tesla</td><td>Round Rock, Texas, US</td><td class="sum">Round Rock police said an unoccupied Tesla Cybercab took &quot;evasive action&quot; to avoid a potential collision and struck a crash attenuator on RM 620; no injuries. Police requested video from Tesla; NHTSA said it is in contact with Tesla.</td><td>property</td><td>under_investigation</td><td>C · news</td><td class="src"><a href="https://www.yahoo.com/news/articles/tesla-robotaxi-app-blocks-austin-010542499.html" rel="noopener">www.yahoo.com</a><a href="https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/" rel="noopener">driveteslacanada.ca</a><a href="https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/" rel="noopener">electrek.co</a></td></tr>
 <tr><td class="id">RIC-2026-021</td><td>2026-11-16</td><td>robotaxi</td><td>Waymo</td><td>San Diego, California</td><td class="sum">A driverless Waymo reportedly stopped on the trolley tracks at the County Center/Little Italy station as the crossing gates came down; after its two passengers got out, it reversed through a gate, breaking its rear window. MTS is investigating. No injuries reported.</td><td>property</td><td>unknown</td><td>C · news</td><td class="src"><a href="https://www.yahoo.com/news/us/articles/waymo-driverless-vehicle-gets-stuck-015101824.html" rel="noopener">www.yahoo.com</a></td></tr>
 <tr><td class="id">RIC-2026-020</td><td>2026-11-11</td><td>robotaxi</td><td>Waymo</td><td>California, United States (US-101 near Burlingame and I-280 named)</td><td class="sum">California&#x27;s DMV barred Waymo from driverless freeway operation and testing, saying its freeway operations &quot;pose an imminent hazard to public safety&quot; after recurring entries into active construction zones. Waymo paused driverless freeway rides nationwide and said no one was hurt.</td><td>none</td><td>unknown</td><td>C · news</td><td class="src"><a href="https://abcnews.com/US/waymo-driverless-cars-barred-california-freeways-series-troubling/story?id=138221652" rel="noopener">abcnews.com</a><a href="https://fortune.com/2026/11/18/waymo-driverless-freeway-ban-california-nationwide/" rel="noopener">fortune.com</a></td></tr>
@@ -112,7 +113,7 @@ The evidence column records what the sources say about the robot's own data, log
 </table>
 </div>
 <footer>Generated from <a href="https://github.com/Jikjii/robot-incident-census/blob/main/data/incidents.csv">data/incidents.csv</a>.
-Last row added 2026-12-23. Rules: <a href="https://github.com/Jikjii/robot-incident-census/blob/main/METHODOLOGY.md">methodology</a>.
+Last row added 2026-12-30. Rules: <a href="https://github.com/Jikjii/robot-incident-census/blob/main/METHODOLOGY.md">methodology</a>.
 Corrections: open an issue with a source.</footer>
 </main>
 </body>
