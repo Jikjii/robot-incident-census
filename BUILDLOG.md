@@ -208,3 +208,19 @@
   1. Merge PR #1 so the weekly Action runs on its schedule and GitHub Pages can be switched on for `docs/`.
   2. RIC-2026-027 is coded `robotaxi`, but no source says whether the Cybercab was driving itself or was remotely operated. Keep it, or hold it until NHTSA's SGO report is published?
   3. Earlier questions in this log are still open: the DOL API key, crashes after a human takeover, robots that are struck, Singapore violations, a type for trucks and shuttles, remote-operator crashes, posts in the weekly Action, the backfill run, and the Ottogi SF arm fatality.
+
+## 2026-12-30 (America/New_York): weekly run
+- Window: incidents reported 2026-12-16 to 2026-12-30. About 20 web searches and page reads, plus the NHTSA SGO, openFDA and Safety Gate pulls (candidate files not committed; the weekly Action owns them). `census/next` was already up to date with `main`, so the rebase was a no-op. The `add_repo` tool wasn't available in this session; the existing clone could fetch and push.
+- Incidents added: 1. Total: 39.
+  - RIC-2026-028: Pitti Engineering, Chhatrapati Sambhajinagar, Maharashtra, India, 2026-12-22: a contract worker cleaning a restricted robotic area was hit by a robot and declared dead at hospital. The company informed Maharashtra's industrial safety department, whose joint and assistant directors visited (Lokmat Times, 2026-12-22, "Tuesday morning"; Free Press Journal, 2026-12-24, adds a work stoppage by about 250 to 300 workers alleging concealment). The robot's make isn't given. Evidence `unknown`. Tier C: no official record found online.
+- Official records checked: the NHTSA SGO file has no release since 2026-12-15, so no new ADS reports. openFDA: eight new NAY injury reports (all Intuitive, received 2026-11-30), routine MAUDE reports, not added. Safety Gate: no robot alerts.
+- TODO: OSHA is still blocked (www.osha.gov 403; the DOL v4 API 401 without a key). Note added. Every other item is done, so nothing was implemented.
+- Not added:
+  - Tampa, about 2026-12-28: a rental-company car ran a red light and hit a driverless Waymo; the Waymo then stopped several blocks away, and the owner called it a hit-and-run. Police cited the other driver; no injuries reported (TechSpot citing Fox 13). Struck, not the cause; whether leaving the scene is itself an incident is a question for Geraldo.
+  - Outside the window, already known or not robot-caused: Goseong (Ottogi SF) arm fatality, September 2026 (already a pending question); Zoox's 332-vehicle recall (December 2025); a patrol robot that fell down a staircase at Hong Kong airport on 2026-08-01 (damage to the robot only, maker not named); a Zoox crash on the Las Vegas Strip around 2026-09-25 (no injuries, cause not stated); two old Intuitive recalls (220086 drape, 217489 console connector) with no injuries.
+- Suggested correction: NTSB's preliminary report HWY26FH008 (https://www.ntsb.gov/investigations/Pages/HWY26FH008.aspx) covers RIC-2026-001 (Waymo, Santa Monica, 2026-01-23). It cites video from the vehicle's own cameras, which may justify `logs_cited`, and gives details that differ from the current summary (the child crossed midblock between queued vehicles; no medical transport). Not changed in this run.
+- Needs Geraldo's decision:
+  1. Merge PR #1 so the weekly Action runs on its schedule and GitHub Pages can be switched on.
+  2. Apply the NTSB correction to RIC-2026-001 above?
+  3. Should a robotaxi leaving a crash scene (Tampa) count as an incident when it was struck?
+  4. Earlier questions in this log are still open: the DOL API key, RIC-2026-027 coding, crashes after a human takeover, robots that are struck, Singapore violations, a type for trucks and shuttles, remote-operator crashes, posts in the weekly Action, the backfill run, and the Ottogi SF arm fatality.
